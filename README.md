@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Samia%20Lafi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Consultante%20QA%20%C2%B7%20Automatisation%20%C2%B7%20IA%20appliqu%C3%A9e%20au%20test&descSize=20&descAlignY=60" alt="Samia Lafi - Consultante QA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Samia%20Lafi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Consultante%20QA%20%C2%B7%20Automatisation%20%C2%B7%20IA%20appliqu%C3%A9e%20au%20test&descSize=20&descAlignY=60" alt="Samia ELAFFY - Consultante QA" width="100%"/>
 
 
 <br/>
