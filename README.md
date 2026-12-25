@@ -57,12 +57,13 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [**playwright-typescript-framework**](https://github.com/VOTRE-USER/playwright-typescript-framework) | Framework d'automatisation E2E : Page Object Model, fixtures, rapports, CI/CD | Playwright, TypeScript, GitHub Actions |
-| [**selenium-java-framework**](https://github.com/VOTRE-USER/selenium-java-framework) | Framework Selenium + TestNG/Cucumber, POM, rapports Allure | Selenium, Java, Maven, Cucumber |
-| [**blazedemo-qa-documentation**](https://github.com/VOTRE-USER/blazedemo-qa-documentation) | Portfolio de documentation QA : user stories, cas de test, matrice de traçabilité, rapport d'anomalies | Jira, Xray, Excel |
-| [**api-testing-postman**](https://github.com/VOTRE-USER/api-testing-postman) | Collections Postman, tests automatisés d'API, variables d'environnement | Postman, Newman |
-| [**genai-for-testing**](https://github.com/VOTRE-USER/genai-for-testing) | Prompts et workflows d'IA générative pour la conception de tests | CT-GenAI, LLM, prompt engineering |
-| [**test-strategy-templates**](https://github.com/VOTRE-USER/test-strategy-templates) | Modèles : plan de test, stratégie de test, rapport de test, checklist de recette | Markdown, Word |
+| [Parabank](https://github.com/samia-hub/Parabank) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports | Tests manuels, plan de test, cas de test, reporting |
+| [playwright-typescript-framework](https://github.com/samia-hub/playwright-typescript-framework) | Framework d'automatisation E2E : Page Object Model, fixtures, rapports, CI/CD | Playwright, TypeScript, GitHub Actions |
+| [selenium-java-framework](https://github.com/samia-hub/selenium-java-framework) | Framework Selenium + TestNG/Cucumber, POM, rapports Allure | Selenium, Java, Maven, Cucumber |
+| [blazedemo-qa-documentation](https://github.com/samia-hub/blazedemo-qa-documentation) | Portfolio de documentation QA : user stories, cas de test, matrice de traçabilité, rapport d'anomalies | Jira, Xray, Excel |
+| [api-testing-postman](https://github.com/samia-hub/api-testing-postman) | Collections Postman, tests automatisés d'API, variables d'environnement | Postman, Newman |
+| [genai-for-testing](https://github.com/samia-hub/genai-for-testing) | Prompts et workflows d'IA générative pour la conception de tests | CT-GenAI, LLM, prompt engineering |
+| [test-strategy-templates](https://github.com/samia-hub/test-strategy-templates) | Modèles : plan de test, stratégie de test, rapport de test, checklist de recette | Markdown, Word |
 
 
 ## 🤖 IA appliquée au test
