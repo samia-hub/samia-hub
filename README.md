@@ -9,7 +9,6 @@
 📍 Tunisie
 
 <img src="https://img.shields.io/badge/ISTQB%C2%AE-Foundation_Level-0A66C2?style=for-the-badge" alt="ISTQB Foundation"/>
-<img src="https://img.shields.io/badge/ISTQB%C2%AE-Test_Analyst_v4.0-6F42C1?style=for-the-badge" alt="ISTQB Test Analyst"/>
 <img src="https://img.shields.io/badge/IQBBA%C2%AE-Business_Analysis-2EA44F?style=for-the-badge" alt="IQBBA"/>
 <img src="https://img.shields.io/badge/ISTQB%C2%AE-CT--GenAI-8957E5?style=for-the-badge" alt="CT-GenAI"/>
 
@@ -49,7 +48,6 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 - 2026: **ISTQB® Certified Tester Foundation Level (CTFL)**
 - 2026: **IQBBA® Foundation Level (Business Analysis)**
-- **ISTQB® Test Analyst (CTAL-TA) v4.0**
 - **ISTQB® CT-GenAI** : Testing with Generative AI
 
 ## 📂 Projets en vedette
