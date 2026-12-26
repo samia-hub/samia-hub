@@ -57,8 +57,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 | Projet | Description | Technologies |
 |---|---|---|
 | [Parabank-qa-manuel ](https://github.com/samia-hub/Parabank) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
-| [ParaBank-qa-automation](https://github.com/samia-hub/Parabank--qa-automation) | Automatisation E2E de ParaBank avec Playwright : inscription, connexion et virement, avec rapport HTML et vidéos. | Playwright, TypeScript, tests E2E |
-
+| [ParaBank QA Automation](https://github.com/samia-hub/Parabank--qa-automation) | Tests end-to-end automatisés : inscription, connexion et virement. | Playwright, TypeScript |
 
 ## 🤖 IA appliquée au test
 
