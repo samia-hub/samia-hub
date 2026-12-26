@@ -29,7 +29,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 - ✅ **Test fonctionnel** : analyse des exigences, conception de cas de test, recette, qualification
 - 🤖 **Automatisation** : Selenium, Playwright, Cypress, BDD (Cucumber)
 - 🔌 **Test d'API** : Postman
-- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI (CT-GenAI)
+- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI ( Xray AI, Atlassian Rovo |
 - 🎓 **Formation** : ISTQB® Foundation, CTAL-TAE, Playwright + TypeScript + Gen AI
 - 📋 **Pilotage qualité** : stratégie de test, plan de test, reporting, gestion des anomalies
 
