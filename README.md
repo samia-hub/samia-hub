@@ -72,15 +72,34 @@ Mes axes d'utilisation de l'IA générative en QA :
 Toujours avec **validation humaine** : l'IA assiste, le testeur décide.
 
 ## 🎓 Formation
+## 🎓 Formations QA : passez au niveau supérieur 🚀
 
-Formatrice QA **CNFCPP** : programmes que j'ai conçus ou dispensés.
+Formatrice QA **CNFCPP** | Inter ou intra-entreprise | En ligne ou en présentiel
 
-| 🏅 Certifications ISTQB® | 🤖 Automatisation & IA | 🧪 Pratique & méthodes |
+### 🏅 Préparation aux certifications ISTQB®
+| Formation | Pour qui ? | Vous saurez |
 |---|---|---|
-| **ISTQB® Foundation Level v4.0** | **CTAL-TAE** : Test Automation Engineering | **Test manuel en pratique** : Jira, Xray, Squash TM, Azure DevOps |
-| **ISTQB® Gen IA** : Testing with Generative AI (CT-GenAI) | **Java & Selenium** | **Agilité** : PSM & PSPO |
-| **ISTQB® Test Manager** | **Playwright + TypeScript + Gen AI** | **Business Analysis (BA)** |
-| **ISTQB® AI Tester (CT-AI) v2.0** : préparation à la certification | | **Testing with DevOps** |
+| **Foundation Level v4.0** | Débutants et testeurs | Maîtriser les bases du test |
+| **Test Manager** | Leads et chefs de projet | Piloter la stratégie et les risques |
+| **CT-GenAI** | Testeurs et équipes QA | Utiliser l'IA générative pour tester |
+| **AI Tester (CT-AI) v2.0** | Testeurs de systèmes IA | Tester des applications d'IA |
+
+### 🤖 Automatisation & IA
+| Formation | Vous saurez |
+|---|---|
+| **Playwright + TypeScript + Gen AI** | Automatiser des tests web avec l'aide de l'IA |
+| **Java & Selenium** | Construire vos tests automatisés |
+| **CTAL-TAE** | Concevoir une architecture d'automatisation |
+
+### 🧪 Pratique & méthodes
+| Formation | Vous saurez |
+|---|---|
+| **Test manuel** (Jira, Xray, Squash TM, Azure DevOps) | Gérer tests et anomalies au quotidien |
+| **Testing with DevOps** | Intégrer les tests dans la livraison continue |
+| **Agilité PSM & PSPO** | Travailler efficacement en Scrum |
+| **Business Analysis** | Transformer le besoin en exigences claires |
+
+📩 **Un besoin de formation pour votre équipe ? Contactez-moi sur [LinkedIn](https://www.linkedin.com/in/samia-elaffy-88a670107/).**
 
 ## 🌱 En ce moment
 
