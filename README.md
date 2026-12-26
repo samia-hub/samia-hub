@@ -78,9 +78,9 @@ Formatrice QA **CNFCPP** : programmes que j'ai conçus ou dispensés.
 | 🏅 Certifications ISTQB® | 🤖 Automatisation & IA | 🧪 Pratique & méthodes |
 |---|---|---|
 | **ISTQB® Foundation Level v4.0** | **CTAL-TAE** : Test Automation Engineering | **Test manuel en pratique** : Jira, Xray, Squash TM, Azure DevOps |
-| **ISTQB® Gen IA** : Testing with Generative AI (CT-GenAI) | **Java & Selenium** | **Scrum Master** |
+| **ISTQB® Gen IA** : Testing with Generative AI (CT-GenAI) | **Java & Selenium** | **Agilité** : PSM & PSPO |
 | **ISTQB® Test Manager** | **Playwright + TypeScript + Gen AI** | **Business Analysis (BA)** |
-| | | **Tests de sécurité** : Testing with Security |
+| **ISTQB® AI Tester (CT-AI) v2.0** : préparation à la certification | | **Testing with DevOps** |
 
 ## 🌱 En ce moment
 
