@@ -72,7 +72,6 @@ Mes axes d'utilisation de l'IA générative en QA :
 Toujours avec **validation humaine** : l'IA assiste, le testeur décide.
 
 ## 🎓 Formation
-## 🎓 Formations QA : passez au niveau supérieur 🚀
 
 Formatrice QA **CNFCPP** | Inter ou intra-entreprise | En ligne ou en présentiel
 
@@ -103,8 +102,8 @@ Formatrice QA **CNFCPP** | Inter ou intra-entreprise | En ligne ou en présentie
 
 ## 🌱 En ce moment
 
-- 🔭 Prochain objectif : un projet d'automatisation Playwright + TypeScript
-- 📚 Je prépare la certification **SAFe® Practitioner**
+- 🛠️ Je réalise des projets d'automatisation avec **Selenium et Java**
+- 📚 Je prépare la certification **ISTQB® Test Automation Engineering (CTAL-TAE) v2.0**
 - 🤝 Ouverte aux **missions QA**, aux **collaborations** et aux **formations en testing**
 
 ## 📫 Me contacter
