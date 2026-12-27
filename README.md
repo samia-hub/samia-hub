@@ -58,8 +58,8 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 ## 🏆 Certifications
 
-- 2026: **ISTQB® Certified Tester Foundation Level (CTFL)**
-- 2026: **IQBBA® Foundation Level (Business Analysis)**
+-  **ISTQB® Certified Tester Foundation Level (CTFL)**
+- **IQBBA® Foundation Level (Business Analysis)**
 - **ISTQB® CT-GenAI** : Testing with Generative AI
 
 ## 🤖 IA appliquée au test
