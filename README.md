@@ -28,7 +28,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 - ✅ **Test fonctionnel** : analyse des exigences, conception de cas de test, recette, qualification
 - 🤖 **Automatisation** : Selenium, Playwright, Cypress, BDD (Cucumber)
 - 🔌 **Test d'API** : Postman
-- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI ( Xray AI, Atlassian Rovo |
+- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI ( Xray AI, Atlassian Rovo)
 - 🎓 **Formation** : ISTQB® Foundation, CTAL-TAE, Playwright + TypeScript + Gen AI
 - 📋 **Pilotage qualité** : stratégie de test, plan de test, reporting, gestion des anomalies
 
@@ -36,13 +36,14 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 | Domaine | Technologies |
 |---|---|
-| **Automatisation** | Playwright (TypeScript), Selenium (Java), Cypress |
-| **BDD** | Cucumber, Gherkin |
-| **API** | Postman |
-| **Langages** | Java, TypeScript/JavaScript, Python, C#, HTML5, CSS3 |
-| **Gestion de tests** | Jira, Xray, TestLink, Squash TM, HP ALM, Azure DevOps |
-| **Gestion de projet** | Trello, Agile (Scrum) |
-| **Autres** | Git, GitHub, MySQL, Power BI, UML, VS Code, Node.js |
+| 🤖 **Automatisation** | **Playwright** (TypeScript), **Selenium** (Java), Cypress |
+| 🚀 **CI/CD** | **GitHub Actions** |
+| 🔌 **API** | Postman |
+| 🥒 **BDD** | Cucumber, Gherkin |
+| 💻 **Langages** | Java, TypeScript/JavaScript, Python, C#, HTML5, CSS3 |
+| 🧪 **Gestion de tests** | Jira, Xray, TestLink, Squash TM, HP ALM, Azure DevOps |
+| 📋 **Gestion de projet** | Agile (Scrum), Trello |
+| 🧰 **Autres** | Git, GitHub, MySQL, Power BI, UML, VS Code, Node.js |
 
 ## 🏆 Certifications
 
@@ -55,7 +56,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 | Projet | Description | Technologies |
 |---|---|---|
 | [Parabank-qa-manuel ](https://github.com/samia-hub/Parabank) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
-| [ParaBank-qA-automation](https://github.com/samia-hub/Parabank--qa-automation) | Tests end-to-end automatisés : inscription, connexion et virement. | Playwright, TypeScript |
+| [ParaBank-qA-automation](https://github.com/samia-hub/Parabank--qa-automation) |Tests end-to-end automatisés avec pipeline CI/CD, inscription, connexion et virement | Playwright, TypeScript ,GitHub Actions 
 
 ## 🤖 IA appliquée au test
 
