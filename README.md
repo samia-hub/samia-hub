@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Samia%20Lafi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Consultante%20QA%20%C2%B7%20Automatisation%20%C2%B7%20IA%20appliqu%C3%A9e%20au%20test&descSize=20&descAlignY=60" alt="Samia ELAFFY - Consultante QA" width="100%"/>
 
-
 <br/>
-
 
 📍 Tunisie
 
@@ -27,8 +25,8 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 - ✅ **Test fonctionnel** : analyse des exigences, conception de cas de test, recette, qualification
 - 🤖 **Automatisation** : Selenium, Playwright, Cypress, BDD (Cucumber)
-- 🔌 **Test d'API** : Postman
-- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI ( Xray AI, Atlassian Rovo)
+- 🔌 **Test d'API** : Postman, Swagger, Playwright
+- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI (Xray AI, Atlassian Rovo)
 - 🎓 **Formation** : ISTQB® Foundation, CTAL-TAE, Playwright + TypeScript + Gen AI
 - 📋 **Pilotage qualité** : stratégie de test, plan de test, reporting, gestion des anomalies
 
@@ -38,7 +36,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 |---|---|
 | 🤖 **Automatisation** | **Playwright** (TypeScript), **Selenium** (Java), Cypress |
 | 🚀 **CI/CD** | **GitHub Actions** |
-| 🔌 **API** | Postman |
+| 🔌 **API** | Postman, Swagger, Playwright |
 | 🥒 **BDD** | Cucumber, Gherkin |
 | 💻 **Langages** | Java, TypeScript/JavaScript, Python, C#, HTML5, CSS3 |
 | 🧪 **Gestion de tests** | Jira, Xray, TestLink, Squash TM, HP ALM, Azure DevOps |
@@ -55,8 +53,14 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [Parabank-qa-manuel ](https://github.com/samia-hub/Parabank) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
-| [ParaBank-qA-automation](https://github.com/samia-hub/Parabank--qa-automation) |Tests end-to-end automatisés avec pipeline CI/CD, inscription, connexion et virement | Playwright, TypeScript ,GitHub Actions 
+| [ParaBank-QA-manuel](https://github.com/samia-hub/Parabank) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
+| [ParaBank-QA-automation](https://github.com/samia-hub/Parabank--qa-automation) | Tests UI et API automatisés avec pipeline CI/CD : inscription, connexion, virement, comptes et clients | Playwright, TypeScript, GitHub Actions |
+
+## 🏆 Certifications
+
+- 2026: **ISTQB® Certified Tester Foundation Level (CTFL)**
+- 2026: **IQBBA® Foundation Level (Business Analysis)**
+- **ISTQB® CT-GenAI** : Testing with Generative AI
 
 ## 🤖 IA appliquée au test
 
