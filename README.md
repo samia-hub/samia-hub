@@ -34,30 +34,23 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 | Domaine | Technologies |
 |---|---|
-| 🤖 **Automatisation** | **Playwright** (TypeScript), **Selenium** (Java), Cypress |
-| 🚀 **CI/CD** | **GitHub Actions** |
+| 🤖 **Automatisation** | Playwright (TypeScript), Selenium (Java), Cypress |
+| 🚀 **CI/CD** | GitHub Actions |
 | 🔌 **API** | Postman, Swagger, Playwright |
 | 🥒 **BDD** | Cucumber, Gherkin |
 | 💻 **Langages** | Java, TypeScript/JavaScript, Python, C#, HTML5, CSS3 |
-| 🧪 **Gestion de tests** | Jira, Xray, TestLink, Squash TM, HP ALM, Azure DevOps |
+| 🧪 **Gestion de tests** | Jira, Zephyr, Xray, TestLink, Squash TM, HP ALM, Azure DevOps |
 | 📋 **Gestion de projet** | Agile (Scrum), Trello |
 | 🧰 **Autres** | Git, GitHub, MySQL, Power BI, UML, VS Code, Node.js |
-
-## 🏆 Certifications
-
-- 2026: **ISTQB® Certified Tester Foundation Level (CTFL)**
-- 2026: **IQBBA® Foundation Level (Business Analysis)**
-- **ISTQB® CT-GenAI** : Testing with Generative AI
 
 ## 📂 Projets en vedette
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [ParaBank-QA-manuel](https://github.com/samia-hub/Parabank) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
+| [ParaBank-QA-manuel](https://github.com/samia-hub/parabank-qa-manual) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
 | [ParaBank-QA-automation](https://github.com/samia-hub/Parabank--qa-automation) | Tests UI et API automatisés avec pipeline CI/CD : inscription, connexion, virement, comptes et clients | Playwright, TypeScript, GitHub Actions |
-
 | [AutomationExercise-QA-manuel](https://github.com/samia-hub/automationexercise-playwright) | Tests manuels de l'inscription : cas de test et exécution dans Zephyr Essential, liés à Jira | Zephyr, Jira |
-| [AutomationExercise-QA-automation](https://github.com/samia-hub/automationexercise-playwright) | Tests automatisés de l'inscription avec exécution CI/CD | Playwright, TypeScript, GitHub Actions |
+| [AutomationExercise-QA-automation](https://github.com/samia-hub/automationexercise-playwright) | Tests automatisés de l'inscription avec pipeline CI/CD | Playwright, TypeScript, GitHub Actions |
 
 ## 🏆 Certifications
 
