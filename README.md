@@ -49,7 +49,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 | Volet | Ce qui est couvert | Outils |
 |---|---|---|
-| [Tests manuels](https://github.com/samia-hub/parabank-qa-manual) | Plan de test, cas de test, rapports, préparés avec l'aide de l'IA. Exécution en cours | Tests manuels |
+| [Tests manuels](https://github.com/samia-hub/Parabank--qa-manuel) | Plan de test, cas de test, rapports, préparés avec l'aide de l'IA. Exécution en cours | Tests manuels |
 | [Automatisation](https://github.com/samia-hub/Parabank--qa-automation) | UI et API : inscription, connexion, virement, comptes, clients | Playwright, TypeScript, GitHub Actions |
 
 ### 🛒 Automation Exercise (inscription)
