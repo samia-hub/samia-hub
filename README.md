@@ -23,34 +23,41 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 
 ## 🎯 Ce que je fais
 
-- ✅ **Test fonctionnel** : analyse des exigences, conception de cas de test, recette, qualification
-- 🤖 **Automatisation** : Selenium, Playwright, Cypress, BDD (Cucumber)
-- 🔌 **Test d'API** : Postman, Swagger, Playwright
-- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts avec GenAI (Xray AI, Atlassian Rovo)
+- ✅ **Test fonctionnel** : analyse des exigences, cas de test, recette, qualification
+- 🤖 **Automatisation** : tests web et API
+- 🧠 **IA appliquée au test** : génération de cas de test, de données et de scripts
+- 📋 **Pilotage qualité** : stratégie et plan de test, reporting, anomalies
 - 🎓 **Formation** : ISTQB® Foundation, CTAL-TAE, Playwright + TypeScript + Gen AI
-- 📋 **Pilotage qualité** : stratégie de test, plan de test, reporting, gestion des anomalies
 
 ## 🛠️ Stack & outils
 
-| Domaine | Technologies |
+| Domaine | Outils |
 |---|---|
-| 🤖 **Automatisation** | Playwright (TypeScript), Selenium (Java), Cypress |
-| 🚀 **CI/CD** | GitHub Actions |
-| 🔌 **API** | Postman, Swagger, Playwright |
-| 🥒 **BDD** | Cucumber, Gherkin |
-| 💻 **Langages** | Java, TypeScript/JavaScript, Python, C#, HTML5, CSS3 |
 | 🧪 **Gestion de tests** | Jira, Zephyr, Xray, TestLink, Squash TM, HP ALM, Azure DevOps |
+| 🤖 **Automatisation web** | Playwright, Selenium, Cypress |
+| 🔌 **Test d'API** | Postman, Swagger, Playwright |
+| 🥒 **BDD** | Cucumber, Gherkin |
+| 🧠 **IA** | Xray AI, Atlassian Rovo |
+| 🚀 **CI/CD** | GitHub Actions |
+| 💻 **Langages** | Java, TypeScript, JavaScript, Python, C#, HTML5, CSS3 |
 | 📋 **Gestion de projet** | Agile (Scrum), Trello |
 | 🧰 **Autres** | Git, GitHub, MySQL, Power BI, UML, VS Code, Node.js |
 
 ## 📂 Projets en vedette
 
-| Projet | Description | Technologies |
+### 🏦 ParaBank (banque en ligne de démonstration)
+
+| Volet | Ce qui est couvert | Outils |
 |---|---|---|
-| [ParaBank-QA-manuel](https://github.com/samia-hub/parabank-qa-manual) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
-| [ParaBank-QA-automation](https://github.com/samia-hub/Parabank--qa-automation) | Tests UI et API automatisés avec pipeline CI/CD : inscription, connexion, virement, comptes et clients | Playwright, TypeScript, GitHub Actions |
-| [AutomationExercise-QA-manuel](https://github.com/samia-hub/AutomationExerciseQAmanuel) | Tests manuels de l'inscription : cas de test et exécution dans Zephyr Essential, liés à Jira | Zephyr, Jira |
-| [AutomationExercise-QA-automation](https://github.com/samia-hub/automationexercise-playwright) | Tests automatisés de l'inscription avec pipeline CI/CD | Playwright, TypeScript, GitHub Actions |
+| [Tests manuels](https://github.com/samia-hub/parabank-qa-manual) | Plan de test, cas de test, rapports, préparés avec l'aide de l'IA. Exécution en cours | Tests manuels |
+| [Automatisation](https://github.com/samia-hub/Parabank--qa-automation) | UI et API : inscription, connexion, virement, comptes, clients | Playwright, TypeScript, GitHub Actions |
+
+### 🛒 Automation Exercise (inscription)
+
+| Volet | Ce qui est couvert | Outils |
+|---|---|---|
+| [Tests manuels](https://github.com/samia-hub/AutomationExerciseQAmanuel) | CT01 nouveau compte, CT02 e-mail déjà utilisé : 2 réussis sur 2 | Jira, Zephyr Essential |
+| [Automatisation](https://github.com/samia-hub/automationexercise-playwright) | CT01 et CT02 réussis en local. Exécution GitHub Actions bloquée par le site | Playwright, TypeScript, GitHub Actions |
 
 ## 🏆 Certifications
 
