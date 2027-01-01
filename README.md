@@ -49,7 +49,7 @@ Je suis aussi formatrice QA (CNFCPP, ALLTest Consulting) : je transmets l'ISTQB�
 |---|---|---|
 | [ParaBank-QA-manuel](https://github.com/samia-hub/parabank-qa-manual) | Tests manuels de l'application bancaire ParaBank : plan de test, cas de test et rapports. Préparés avec l'aide de l'IA, exécution en cours | Tests manuels, plan de test, cas de test, reporting |
 | [ParaBank-QA-automation](https://github.com/samia-hub/Parabank--qa-automation) | Tests UI et API automatisés avec pipeline CI/CD : inscription, connexion, virement, comptes et clients | Playwright, TypeScript, GitHub Actions |
-| [AutomationExercise-QA-manuel](https://github.com/samia-hub/automationexercise-playwright) | Tests manuels de l'inscription : cas de test et exécution dans Zephyr Essential, liés à Jira | Zephyr, Jira |
+| [AutomationExercise-QA-manuel](https://github.com/samia-hub/AutomationExerciseQAmanuel) | Tests manuels de l'inscription : cas de test et exécution dans Zephyr Essential, liés à Jira | Zephyr, Jira |
 | [AutomationExercise-QA-automation](https://github.com/samia-hub/automationexercise-playwright) | Tests automatisés de l'inscription avec pipeline CI/CD | Playwright, TypeScript, GitHub Actions |
 
 ## 🏆 Certifications
